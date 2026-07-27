@@ -37,7 +37,7 @@ microsoft365-toolkit/
 ## 📚 Documentação
 
 Conceitos, implementação e troubleshooting detalhados em
-[infrastructure-documentation](https://github.com/vitones123/infrastructure-documentation).
+[infrastructure-documentation](https://github.com/vitorcardoso-ti/infrastructure-documentation).
 
 ## 🗺️ Roadmap Futuro
 
